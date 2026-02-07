@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GenAI Prompt</string>
+    <string name="status_initial">ボタンを押してモデルの状態を確認してください</string>
+    <string name="checking_status">確認中…</string>
+    <string name="status_available">モデルは利用可能です</string>
+    <string name="status_downloadable">モデルのダウンロードが必要です</string>
+    <string name="status_downloading">モデルをダウンロード中です</string>
+    <string name="status_unavailable">このデバイスではモデルを利用できません</string>
+    <string name="check_status">ステータス確認</string>
+    <string name="download_model">モデルをダウンロード</string>
+    <string name="download_starting">ダウンロードを開始します…</string>
+    <string name="download_progress">ダウンロード中: %1$d%%</string>
+    <string name="download_complete">ダウンロード完了</string>
+    <string name="open_prompt">プロンプト画面へ</string>
+    <string name="prompt_hint">プロンプトを入力してください</string>
+    <string name="streaming_mode">ストリーミング</string>
+    <string name="send">送信</string>
+    <string name="generating">生成中…</string>
+    <string name="error_check">エラー: %1$s</string>
+    <string name="error_download">ダウンロードエラー: %1$s</string>
+    <string name="error_generate">生成エラー: %1$s</string>
+</resources>
